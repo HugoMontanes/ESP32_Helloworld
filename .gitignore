@@ -1,4 +1,4 @@
 "*.bin" 
 "*.ninjalog" 
 "*.bin_timestamp" 
-"build/"
+build
