@@ -93,4 +93,5 @@ extern "C" void app_main(void)
     ESP_ERROR_CHECK(esp_event_handler_register(WIFI_EVENT, ESP_EVENT_ANY_ID, &event_handler, &fw_basics));
     ESP_ERROR_CHECK(esp_event_handler_register(IP_EVENT, IP_EVENT_STA_GOT_IP, &event_handler, &fw_basics));
     //void (void *, esp_event_base_t, int32_t, void *) funct_pointer = &event_handler;
+    //Gagot esta buenisimo.
 }
